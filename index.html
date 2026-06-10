@@ -1,0 +1,745 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#0D1A21">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<meta name="apple-mobile-web-app-title" content="Mundial 2026">
+<title>Mercados Mundial 2026 — más allá del 1X2</title>
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<meta name="apple-mobile-web-app-title" content="VALORA">
+<meta name="theme-color" content="#0D1A21">
+<link rel="apple-touch-icon" href="data:image/png;base64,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">
+<link rel="icon" href="data:image/png;base64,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">
+<link rel="manifest" href="data:application/manifest+json,%7B%22name%22%3A%20%22VALORA%20Mundial%202026%22%2C%20%22short_name%22%3A%20%22VALORA%22%2C%20%22start_url%22%3A%20%22.%22%2C%20%22display%22%3A%20%22standalone%22%2C%20%22background_color%22%3A%20%22%230D1A21%22%2C%20%22theme_color%22%3A%20%22%230D1A21%22%2C%20%22icons%22%3A%20%5B%7B%22src%22%3A%20%22data%3Aimage/png%3Bbase64%2CiVBORw0KGgoAAAANSUhEUgAAALQAAAC0CAIAAACyr5FlAAAJH0lEQVR4nO2d23JURRSGe2YyOU40UCAQrARKQiQl4WgSKOFCsQQLFCG8gVz5Bj6DVVx4ia9AgoSDyqmUKkkgQDgIIkZEDoIREslkkknm4EWocSRZO9Nrunvv7vm/S6p20vR8s1b36l47odr65QKA2Qj7PQAQXCAHIIEcgARyABLIAUggByCBHIAEcgASyAFIIAcggRyABHIAEsgBSCAHIIEcgARyABLIAUggByCBHIAEcgASyAFIIAcggRyApMzvAczBw4Nv%2BD0EvSzdP%2Bj3EEhCAWxqcl4IiqCJEiA5StaJmQTEEv/lgBMe%2BGuJzwtSmOGNv/PjW%2BSAFlL4EkL8iRwwQxZfZsx05IAWRWIyhBiNHDCjeEzOoTk5YIYqjM2kITlghlrMzKcJOWCGDgzMqnY5YIY%2BdM%2BtXjlghm60zjCO7AGJRjkQNsygb551yQEzTKJptpFWAIkWORA2zKNjztXLATP8QvnMI60AEsgBSBTLgZziL2rnH5EDkEAOQKJSDuSUIKDwUwh6x9vhC/HPDj6RfWrt8opjn7%2BuYzyzcqBn%2BIsjz2Sf2tMe%2B/LTRTrGo4qgp5Xt62pqq6QHOXA3efevKR3jmZWuvlHGU/s2v6J8JGoJuhyV0dCujTHGg4d6OR8Yg4G7yd%2BeSIu4uK7snVVVOsajEGVy6Ftw7Ntcy3iqqzeufCSz/yJW2OjcFAuHlI/lBao%2Bi6BHDiFE24rKxoVR2afuDU1dGpzQMZ580hlx5CLHws5NHOMNY4EcgjuVh/QHj%2B9vJoaep2WfWrusomlJuY7xqMUWOWIh%2BSDc0x9PpbMahvMfXayVDS9RmscOORoWRNubpJdvz%2BLpszcSOsYzTSKZ%2BXZA%2BudHy0Ifv81ZYpvHDjmEEPuCl1lOXBlLJDOyT73fWj0vFtExHuVYI8fOjTWVUenUcvLq2Oi49OdXILwNkS05RVgkR6wyvGN9jexTE1PZ45fHdIxn6Hn63C3pnDI/Fnn3rWod49GBNXIIfmbRUg37%2BmI8LR%2BSPmmPlUW01TdUY5McW1qqF9dJHwadvz3%2BeCSlfDBu71OmsUmOcEjs7ZBe52eyortP8bJ08PHU1d%2BTsk%2B9ubR8dUOF2pFoxSY5BPebpzyzME/abKiK5mOZHE1Lytcsk/7y3Xow%2BfPDSYXDYISiSFjs6YAcmvF9Wdo/OHFvSPoYdmtL9Wuv2lHeyGGfHLvbYtEy6QV/d188q6iSzvPMrqXoNPbJMS8W2bZaulTw53Dq/O3x4n97Kp3t6ZcunNRWhT9YK12k8R375BDsQ1rWKvIlzt5IDMelj2E/2hhjlHd9x0o5trVWz5c/njh2aSw5VWxq4R3WdFqYU4SlcpRFQrvbpAseo%2BOZk1eLKqXHJzg/oXFhtG1FZTG/1y%2BslEPwCx5FVcOOXx6bkI891pU3ctgqR2tjRXO99GWqMzcSI2P8Q1rGPiUUEns32XF7Yya2yiFYy9JUOsu78imEeDKS%2BvFn6f1OR1NVwwLpC7ABwWI59nbEIvLDZ1fDuvviGfnlrBUXiSkslmNRXdmWVdIFj/7BiT/%2B5vQ7dcmXzKvKQzs32lfeyGGxHMJgS8svjyZ/ui99DLtjXU2s0uIZtnjogtssyThT5ZbMg97w6I3dclRGQzs3SO8FZG9jZLPi8AXpYGNFw6M3dssh%2BJlFIhL03Rl/8FT6LtneDo0Nj2awXo72Jk6zpNQNUOdvmVNYL4dgbReHnqd/uFnQ3fGpVPboJWk5bGl49MYNOTjNkgVmllPXE/8kpIuqDoQN4YYcDQs4J1vfDCQK6Vdj3DK3qOHRGxfkEKxvaiKZOXFljiPW54nMqWvSnUvbVlvT8OiNI3Ls3MC5TTPnSrPnUnwyJX8M60ROEc7IUVvFaZY8d2uOt2t0y%2B9T5sci78nfYgwmjsghWNcm0hmv6tajZ6neO9LHsHY1PHrjjhxbWqoXyTdLeqw3u1gX1p3JKcIlOXjNktfuJX99PPshbbf8EUxzvWUNj964I4dQ2u908z6nSc6lsCEck2NlPadZsrt3dGb6YPQxRMJiT7sL5Y0cTskhWMHj/tPUxf%2B/lDKTFYflr/ZsZS16goxrcuxu42wWXsosvFd6OJZThHtyzItFtrVKlxmO9sen8opdjKs9ljY8euOaHIKVWUbGMqevvyiTJ1mvEdtlZ8OjNw7KwWuWzBU8vmO9gNC9nCKclIPXLHnyWmLaCcbVHnsbHr1xUA7Buv4zmcr29MdHxjJn5F96bG/DozdObb1yrFlW0VxffvuRXBWrqzeeSgvZ16Vb3fDojZuRQ7CCR%2B%2Bd8a9Oj8g%2B1W5zw6M3zsrBaJbMZsUgcc7igas5RTgsB69ZUpbKqN0Nj944K4cw0sT84Xq7Gx69cfY/JoTYsZ7TLCmF1U30c%2BKyHLxmycJZXFe2pcWRG4Gz4rIcQnPh0oGGR28cl4P3lyULxO2cIpyXI8S6O1gIa5dVrJR/KZlduFkhzadzU%2B2Bo8Oq3m2d/2Nn/fel%2BwcLeVzf32hWiOORQ%2Bg5FeOd7VmH%2B3IIDctSi/7CYzGUhBy8ZkkPnLy9MZOSkKO2Krx9nbIit0sNj96UhBxC6Xedd4fZRkpFDoV9AyWSU0TpyMFrlpxJc315a6M7DY/elIocQtHFi9IJG6Kk5OA1S%2BYTDrnW8OiNUxVSl6qTQaCEIgeQBXIAEsgBSCAHIIEcgMSp3UrxYL%2BTDyIHIFEmR4HfOWAAVZ8FIgcggRyABHIAEpW7laX7B4tZxmOnoASFiz9EDkACOQCJYjmwofUXtfOPyAFIIAcgUS8HMotfKJ95LZEDfphHx5wjrQASXXIgeJhE02xrjBzwwwz65hlpBZDolQPBQzdaZ1h75IAf%2BtA9tybSCvzQgYFZNbTmgB9qMTOf5hak8EMVxmbS6G4FfhSPyTk03bcy/X/DbS4G5r9aodr65YZ/5TTwQwpfgq5vckwDRebEx1zsc4UUqxBv/J0fnyNHPogiOQLynQmQHDlK1pKAOJEjiHLk47woQRMin6DLAXwER/aABHIAEsgBSCAHIIEcgARyABLIAUggByCBHIAEcgASyAFIIAcggRyABHIAEsgBSCAHIIEcgARyABLIAUggByCBHIAEcgCSfwFYMpwsIDQ9OgAAAABJRU5ErkJggg%3D%3D%22%2C%20%22sizes%22%3A%20%22180x180%22%2C%20%22type%22%3A%20%22image/png%22%7D%5D%7D">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Saira+Condensed:wght@600;800&family=IBM+Plex+Sans:wght@400;500;600&family=IBM+Plex+Mono:wght@500;600&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#0D1A21;--panel:#13242E;--panel2:#0F1E27;--line:#1F3642;--ink:#E8EFF2;--muted:#7E97A3;--amber:#F2B544;--green:#3FD98A;--red:#FF6464;--mono:'IBM Plex Mono',monospace}
+*{box-sizing:border-box;margin:0;padding:0}
+body{background:var(--bg);color:var(--ink);font-family:'IBM Plex Sans',sans-serif;font-size:15px;line-height:1.45;padding-bottom:70px}
+.wrap{max-width:720px;margin:0 auto;padding:0 13px}
+header{padding:18px 0 12px;border-bottom:1px solid var(--line)}
+.brand{font-family:'Saira Condensed';font-weight:800;font-size:29px;letter-spacing:1px;line-height:.95}
+.brand span{color:var(--amber)}
+.tagline{color:var(--muted);font-size:12.5px;margin-top:3px}
+.banner{background:var(--panel);border:1px solid var(--line);border-left:3px solid var(--amber);border-radius:11px;padding:13px 14px;margin:13px 0;font-size:12.7px;color:var(--muted);line-height:1.55}
+.banner b{color:var(--ink)}
+label{display:block;font-size:11px;color:var(--muted);font-weight:600;margin:12px 0 4px;text-transform:uppercase;letter-spacing:.4px}
+select,input{width:100%;background:var(--panel2);border:1px solid var(--line);border-radius:9px;color:var(--ink);padding:10px 12px;font-size:15px;font-family:inherit}
+select:focus,input:focus{outline:2px solid var(--amber);border-color:var(--amber)}
+.filters{display:flex;gap:8px;align-items:flex-end;margin-top:10px}
+.filters>div{flex:1}
+.seg{display:flex;gap:4px;background:var(--panel2);border:1px solid var(--line);border-radius:9px;padding:4px}
+.seg button{flex:1;background:transparent;border:none;color:var(--muted);font-weight:600;font-size:12px;padding:6px 4px;border-radius:6px;cursor:pointer;font-family:inherit}
+.seg button.on{background:var(--amber);color:#1A1206}
+.matchhead{background:var(--panel);border:1px solid var(--line);border-radius:13px;padding:13px;margin:14px 0 6px}
+.matchhead .t{font-family:'Saira Condensed';font-weight:800;font-size:21px;letter-spacing:.5px}
+.matchhead .s{font-size:12px;color:var(--muted);font-family:var(--mono);margin-top:3px}
+.cat{font-family:'Saira Condensed';font-weight:800;font-size:14px;letter-spacing:.6px;text-transform:uppercase;margin:18px 0 7px;display:flex;align-items:center;gap:8px}
+.tag{font-family:var(--mono);font-size:9.5px;font-weight:600;padding:2px 7px;border-radius:5px}
+.tag.hi{background:rgba(63,217,138,.14);color:var(--green)}
+.tag.mid{background:rgba(242,181,68,.14);color:var(--amber)}
+.tag.lo{background:rgba(255,100,100,.14);color:var(--red)}
+.mkt{display:flex;align-items:center;gap:10px;background:var(--panel);border:1px solid var(--line);border-radius:11px;padding:11px 13px;margin-bottom:8px}
+.mkt.zone{border-color:var(--amber);box-shadow:0 0 0 1px rgba(242,181,68,.3) inset}
+.mkt .name{flex:1;font-size:14px;font-weight:500}
+.mkt .pwrap{width:74px;text-align:right}
+.mkt .p{font-family:var(--mono);font-weight:600;font-size:15px}
+.mkt .plab{font-size:9.5px;color:var(--muted);text-transform:uppercase}
+.mkt .owrap{width:64px;text-align:right}
+.mkt .o{font-family:var(--mono);font-weight:600;font-size:17px;color:var(--amber)}
+.mkt .olab{font-size:9.5px;color:var(--muted);text-transform:uppercase}
+.zoneflag{font-size:9px;color:var(--amber);font-weight:700;letter-spacing:.5px}
+.ev{margin-top:16px;background:var(--panel);border:1px solid var(--line);border-radius:13px;padding:14px}
+.ev h3{font-family:'Saira Condensed';font-weight:800;font-size:16px;letter-spacing:.5px;text-transform:uppercase;margin-bottom:4px}
+.ev p{font-size:12px;color:var(--muted);margin-bottom:10px}
+.evrow{display:flex;gap:8px}
+.evrow select{flex:2}.evrow input{flex:1;font-family:var(--mono)}
+.evrow button{background:var(--amber);color:#1A1206;border:none;border-radius:9px;padding:0 16px;font-weight:700;cursor:pointer;font-family:inherit}
+.evout{font-family:var(--mono);font-size:13px;margin-top:10px;padding:9px 11px;border-radius:8px}
+.evout.pos{background:rgba(63,217,138,.12);color:var(--green)}
+.evout.neg{background:rgba(255,100,100,.12);color:var(--red)}
+.foot{font-size:11.5px;color:var(--muted);margin-top:22px;line-height:1.6;border-top:1px solid var(--line);padding-top:14px}
+.tabs{display:flex;gap:6px;margin:13px 0 4px}
+.tabs button{flex:1;padding:10px 4px;border:1px solid var(--line);border-radius:10px;background:var(--panel2);color:var(--muted);font-weight:700;font-size:13.5px;cursor:pointer;font-family:inherit}
+.tabs button.on{background:var(--amber);color:#1A1206;border-color:var(--amber)}
+.hidden{display:none}
+.mkt .bet{flex:0 0 auto;background:transparent;border:1px solid var(--amber);color:var(--amber);border-radius:8px;padding:7px 10px;font-weight:700;font-size:12px;cursor:pointer;font-family:inherit}
+.mkt .bet:active{background:var(--amber);color:#1A1206}
+/* banca */
+.bankcard{background:var(--panel);border:1px solid var(--line);border-radius:14px;padding:16px;margin-top:13px}
+.bankcard h3{font-family:'Saira Condensed';font-weight:800;font-size:17px;letter-spacing:.5px;text-transform:uppercase;margin-bottom:4px}
+.bankcard .sub{font-size:12px;color:var(--muted);margin-bottom:10px}
+.bigbal{font-family:var(--mono);font-weight:600;font-size:38px;line-height:1;margin:6px 0 2px}
+.balrow{display:flex;gap:8px;margin-top:12px}
+.balrow .b{flex:1;background:var(--panel2);border:1px solid var(--line);border-radius:10px;padding:10px}
+.balrow .b .k{font-size:10px;color:var(--muted);text-transform:uppercase;letter-spacing:.4px}
+.balrow .b .v{font-family:var(--mono);font-weight:600;font-size:17px;margin-top:2px}
+.setbank{display:flex;gap:8px;align-items:flex-end;margin-top:6px}
+.setbank>div{flex:1}
+.setbank button{background:transparent;border:1px solid var(--line);color:var(--ink);border-radius:9px;padding:10px 14px;font-weight:700;cursor:pointer;font-family:inherit}
+.bet-item{background:var(--panel2);border:1px solid var(--line);border-radius:11px;padding:11px 12px;margin-bottom:8px}
+.bet-item.W{border-left:3px solid var(--green)}
+.bet-item.L{border-left:3px solid var(--red)}
+.bet-item.V{border-left:3px solid var(--muted);opacity:.7}
+.bet-item .bt{font-weight:600;font-size:13.5px}
+.bet-item .bm{font-family:var(--mono);font-size:11.5px;color:var(--muted);margin-top:2px}
+.bet-acts{display:flex;gap:6px;margin-top:9px}
+.bet-acts button{flex:1;border:1px solid var(--line);background:transparent;color:var(--ink);border-radius:8px;padding:7px;font-weight:600;font-size:12.5px;cursor:pointer;font-family:inherit}
+.bet-acts .w{border-color:var(--green);color:var(--green)}
+.bet-acts .l{border-color:var(--red);color:var(--red)}
+.bet-acts .x{border-color:var(--line);color:var(--muted)}
+.daygroup{font-family:var(--mono);font-size:12px;color:var(--amber);margin:14px 0 6px;font-weight:600}
+.daypnl{float:right;color:var(--muted)}
+.empty{color:var(--muted);text-align:center;padding:20px 8px;font-size:13.5px}
+.slip{position:fixed;left:0;right:0;bottom:0;background:var(--panel);border-top:1px solid var(--amber);padding:13px;z-index:50;transform:translateY(110%);transition:transform .25s}
+.slip.show{transform:translateY(0)}
+.slip .st{font-size:13px;margin-bottom:8px}.slip .st b{color:var(--amber)}
+.slip .sr{display:flex;gap:8px}
+.slip input{flex:1;font-family:var(--mono)}
+.slip button{background:var(--amber);color:#1A1206;border:none;border-radius:9px;padding:0 18px;font-weight:700;cursor:pointer;font-family:inherit}
+.slip .cancel{background:transparent;border:1px solid var(--line);color:var(--muted);padding:0 12px}
+@media(prefers-reduced-motion:reduce){.slip{transition:none}}
+.cday{font-family:'Saira Condensed';font-weight:800;font-size:15px;letter-spacing:.5px;color:var(--amber);margin:16px 0 7px;text-transform:uppercase}
+.crow{display:flex;align-items:center;gap:10px;background:var(--panel);border:1px solid var(--line);border-radius:11px;padding:10px 12px;margin-bottom:7px;cursor:pointer}
+.crow:active{border-color:var(--amber)}
+.crow .ct{font-family:var(--mono);font-size:13px;font-weight:600;width:78px;color:var(--ink)}
+.crow .cmatch{flex:1;font-size:14px;font-weight:500}
+.crow .cgr{font-family:var(--mono);font-size:10.5px;color:var(--muted);background:var(--panel2);border:1px solid var(--line);border-radius:6px;padding:2px 7px}
+.crow .cgo{color:var(--amber);font-size:18px}
+.kohead{font-family:'Saira Condensed';font-weight:800;font-size:18px;letter-spacing:.6px;color:var(--ink);margin:22px 0 4px;text-transform:uppercase;border-top:1px solid var(--line);padding-top:16px}
+.kosub{font-size:12px;color:var(--muted);margin-bottom:6px}
+.koround{font-family:var(--mono);font-size:12px;color:var(--amber);font-weight:600;margin:14px 0 6px}
+.koround span{color:var(--muted);font-weight:400}
+.koslot{background:var(--panel);border:1px solid var(--line);border-radius:11px;padding:10px 11px;margin-bottom:7px}
+.koslot .kn{font-family:var(--mono);font-size:10.5px;color:var(--muted);margin-bottom:6px}
+.kopick{display:flex;gap:6px;align-items:center}
+.kopick select{flex:1;padding:8px 9px;font-size:13.5px}
+.kopick .vs{color:var(--muted);font-size:12px}
+.koslot .kogo{margin-top:8px;width:100%;background:transparent;border:1px solid var(--amber);color:var(--amber);border-radius:8px;padding:8px;font-weight:700;font-size:13px;cursor:pointer;font-family:inherit}
+.koslot .kogo:disabled{opacity:.35;border-color:var(--line);color:var(--muted);cursor:default}
+</style>
+</head>
+<body>
+<div class="wrap">
+<header>
+  <div class="brand">MERCADOS <span>·</span> MUNDIAL 2026</div>
+  <div class="tagline">Goles · córners · tarjetas · faltas — no solo 1X2</div>
+</header>
+
+<div class="tabs">
+  <button class="on" data-tab="mercados">Mercados</button>
+  <button data-tab="calendario">Calendario</button>
+  <button data-tab="banca">Mi banca</button>
+</div>
+
+<!-- ============ MERCADOS ============ -->
+<section id="tab-mercados">
+<div class="banner">
+  <b>Lo primero, sin rodeos:</b> cuota alta y probabilidad alta <b>no existen juntas</b> — si fuera muy probable, la casa pagaría poco. Lo que sí buscas es la <b>zona de valor</b>: mercados con probabilidad decente (45–70%) que pagan más que el 1X2 obvio. La app te los resalta. Toca <b>+ Apostar</b> en cualquier mercado para registrarlo en tu banca.
+</div>
+
+<label>Elige el partido</label>
+<select id="match"></select>
+
+<div class="filters">
+  <div>
+    <label>Probabilidad mínima</label>
+    <select id="minp">
+      <option value="0">Todas</option>
+      <option value="0.4" selected>≥ 40%</option>
+      <option value="0.5">≥ 50%</option>
+      <option value="0.6">≥ 60%</option>
+    </select>
+  </div>
+  <div>
+    <label>Ordenar</label>
+    <div class="seg">
+      <button class="on" data-s="cat">Por tipo</button>
+      <button data-s="odds">Cuota ↓</button>
+      <button data-s="prob">Prob ↓</button>
+    </div>
+  </div>
+</div>
+
+<div id="head"></div>
+<div id="markets"></div>
+
+<div class="ev">
+  <h3>¿Tiene valor tu cuota?</h3>
+  <p>Elige el mercado, pega la cuota que ves en la casa y calcula el EV.</p>
+  <div class="evrow">
+    <select id="evsel"></select>
+    <input id="evodd" type="number" step="0.01" placeholder="cuota">
+    <button id="evbtn">Ver</button>
+  </div>
+  <div id="evout"></div>
+</div>
+
+<div class="foot" id="foot"></div>
+</section>
+
+<!-- ============ CALENDARIO ============ -->
+<section id="tab-calendario" class="hidden">
+  <div class="banner" style="border-left-color:var(--green)">
+    Calendario completo de la fase de grupos · 72 partidos · <b>horarios en hora de Perú (PET)</b>. Toca cualquier partido para ver sus mercados.
+  </div>
+  <div class="filters">
+    <div>
+      <label>Filtrar grupo</label>
+      <select id="cGroup"><option value="all">Todos</option></select>
+    </div>
+    <div>
+      <label>Filtrar fecha (jornada)</label>
+      <select id="cMd"><option value="all">Todas</option><option value="1">Fecha 1</option><option value="2">Fecha 2</option><option value="3">Fecha 3</option></select>
+    </div>
+  </div>
+  <div id="calList"></div>
+
+  <div class="kohead">Fases eliminatorias</div>
+  <div class="kosub">Tú asignas los clasificados a medida que terminen los grupos. Cuando elijas los dos equipos de un cruce, pulsa <b>Ver mercados</b> para analizarlo igual que cualquier partido. Tus elecciones se guardan.</div>
+  <div id="koList"></div>
+</section>
+
+<!-- ============ MI BANCA ============ -->
+<section id="tab-banca" class="hidden">
+  <div class="bankcard">
+    <h3>Banca actual</h3>
+    <div class="sub" id="bankSub">Dinero recreativo. Empieza fijando tu banca inicial.</div>
+    <div class="bigbal" id="bigBal">S/ 0.00</div>
+    <div class="balrow">
+      <div class="b"><div class="k">Inicial</div><div class="v" id="balIni">S/ 0</div></div>
+      <div class="b"><div class="k">Ganancia neta</div><div class="v" id="balNet">S/ 0</div></div>
+      <div class="b"><div class="k">Pendiente</div><div class="v" id="balPend">S/ 0</div></div>
+    </div>
+    <div class="balrow">
+      <div class="b"><div class="k">Apuestas</div><div class="v" id="balN">0</div></div>
+      <div class="b"><div class="k">Acierto</div><div class="v" id="balHit">0%</div></div>
+      <div class="b"><div class="k">En juego hoy</div><div class="v" id="balToday">S/ 0</div></div>
+    </div>
+    <div class="setbank">
+      <div><label>Fijar / modificar banca inicial (S/)</label><input id="bankInput" type="number" min="1" step="10" placeholder="100"></div>
+      <button id="bankSet">Guardar</button>
+    </div>
+  </div>
+
+  <div class="bankcard">
+    <h3>Apuestas pendientes</h3>
+    <div class="sub">Marca el resultado cuando termine el partido y se suma o resta de tu banca.</div>
+    <div id="pendList"><div class="empty">Sin apuestas pendientes. Toca “+ Apostar” en un mercado.</div></div>
+  </div>
+
+  <div class="bankcard">
+    <h3>Historial por día</h3>
+    <div id="histList"><div class="empty">Aún no resuelves ninguna apuesta.</div></div>
+  </div>
+
+  <div class="foot">Dinero recreativo, como dijiste: solo lo que no te haga falta. La banca y las apuestas se guardan en este navegador. Si algún día apostar deja de ser diversión, para — Perú: línea 113 opción 5.</div>
+</section>
+
+<!-- slip flotante para fijar el monto -->
+<div class="slip" id="slip">
+  <div class="st" id="slipText"></div>
+  <div class="sr" style="margin-bottom:8px">
+    <input id="slipOdd" type="number" min="1.01" step="0.01" placeholder="cuota real de la casa">
+    <input id="slipStake" type="number" min="1" step="1" placeholder="monto S/">
+  </div>
+  <div class="sr">
+    <button id="slipAdd" style="flex:1">Registrar apuesta</button>
+    <button class="cancel" id="slipCancel">✕</button>
+  </div>
+  <div id="slipHint" style="font-size:11px;color:var(--muted);margin-top:7px"></div>
+</div>
+</div>
+
+<script>
+(function(){
+// --- compatibilidad: si la app está alojada fuera de Claude, guarda en el navegador ---
+if(!window.storage){
+  window.storage={
+    get:async k=>{const v=localStorage.getItem(k);return v==null?null:{key:k,value:v};},
+    set:async(k,v)=>{localStorage.setItem(k,v);return{key:k,value:v};},
+    delete:async k=>{localStorage.removeItem(k);return{key:k,deleted:true};},
+    list:async p=>({keys:Object.keys(localStorage).filter(x=>!p||x.startsWith(p))})
+  };
+}
+// --- manifest dinámico: permite "Agregar a pantalla de inicio" como app ---
+try{
+  const icon='data:image/svg+xml,'+encodeURIComponent('<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100"><rect width="100" height="100" rx="20" fill="%230D1A21"/><text x="50" y="64" font-size="44" text-anchor="middle" font-family="sans-serif" font-weight="800" fill="%23F2B544">M26</text></svg>');
+  const man={name:'Mercados Mundial 2026',short_name:'Mundial 2026',start_url:'.',display:'standalone',background_color:'#0D1A21',theme_color:'#0D1A21',icons:[{src:icon,sizes:'any',type:'image/svg+xml'}]};
+  const link=document.createElement('link');link.rel='manifest';
+  link.href=URL.createObjectURL(new Blob([JSON.stringify(man)],{type:'application/json'}));
+  document.head.appendChild(link);
+}catch(e){}
+})();
+</script>
+<script>
+(function(){
+const _mem={};
+const store={
+  get(k){try{const v=localStorage.getItem(k);return v==null?null:{value:v};}catch(e){return (k in _mem)?{value:_mem[k]}:null;}},
+  set(k,v){try{localStorage.setItem(k,v);}catch(e){_mem[k]=v;}}
+};
+const ELO={
+'México':1810,'Sudáfrica':1635,'Corea del Sur':1760,'República Checa':1788,
+'Canadá':1788,'Bosnia':1742,'Qatar':1678,'Suiza':1895,'Brasil':1991,'Marruecos':1858,
+'Haití':1505,'Escocia':1780,'Estados Unidos':1815,'Paraguay':1702,'Australia':1718,
+'Turquía':1875,'Alemania':1932,'Curazao':1505,'Costa de Marfil':1752,'Ecuador':1938,
+'Países Bajos':1948,'Japón':1879,'Suecia':1800,'Túnez':1690,'Bélgica':1850,'Egipto':1662,
+'Irán':1782,'Nueva Zelanda':1505,'España':2157,'Cabo Verde':1568,'Arabia Saudita':1640,
+'Uruguay':1890,'Francia':2063,'Senegal':1869,'Irak':1602,'Noruega':1914,'Argentina':2114,
+'Argelia':1762,'Austria':1792,'Jordania':1600,'Portugal':1986,'RD Congo':1722,
+'Uzbekistán':1660,'Colombia':1982,'Inglaterra':2021,'Croacia':1911,'Ghana':1702,'Panamá':1682};
+const HOSTS={'México':1,'Estados Unidos':1,'Canadá':1}, HB=55;
+const GROUPS={A:['México','Sudáfrica','Corea del Sur','República Checa'],B:['Canadá','Bosnia','Qatar','Suiza'],
+C:['Brasil','Marruecos','Haití','Escocia'],D:['Estados Unidos','Paraguay','Australia','Turquía'],
+E:['Alemania','Curazao','Costa de Marfil','Ecuador'],F:['Países Bajos','Japón','Suecia','Túnez'],
+G:['Bélgica','Egipto','Irán','Nueva Zelanda'],H:['España','Cabo Verde','Arabia Saudita','Uruguay'],
+I:['Francia','Senegal','Irak','Noruega'],J:['Argentina','Argelia','Austria','Jordania'],
+K:['Portugal','RD Congo','Uzbekistán','Colombia'],L:['Inglaterra','Croacia','Ghana','Panamá']};
+const PAT=[[0,1,1],[2,3,1],[3,1,2],[0,2,2],[3,0,3],[1,2,3]];
+
+// --- fixture real con fecha y hora de Perú (PET) ---
+// [día, claveOrden(AAAAMMDD), hora-texto, minutosParaOrden, equipoA, equipoB]
+const FIX=[
+['Jue 11 jun',20260611,'3:00 p.m.',900,'México','Sudáfrica'],
+['Jue 11 jun',20260611,'10:00 p.m.',1320,'Corea del Sur','República Checa'],
+['Vie 12 jun',20260612,'2:00 p.m.',840,'Canadá','Bosnia'],
+['Vie 12 jun',20260612,'11:00 p.m.',1380,'Estados Unidos','Paraguay'],
+['Sáb 13 jun',20260613,'5:00 p.m.',1020,'Qatar','Suiza'],
+['Sáb 13 jun',20260613,'6:00 p.m.',1080,'Brasil','Marruecos'],
+['Sáb 13 jun',20260613,'7:00 p.m.',1140,'Haití','Escocia'],
+['Sáb 13 jun',20260613,'2:00 a.m. (14 jun)',1560,'Australia','Turquía'],
+['Dom 14 jun',20260614,'1:00 p.m.',780,'Alemania','Curazao'],
+['Dom 14 jun',20260614,'4:00 p.m.',960,'Países Bajos','Japón'],
+['Dom 14 jun',20260614,'6:00 p.m.',1080,'Costa de Marfil','Ecuador'],
+['Dom 14 jun',20260614,'10:00 p.m.',1320,'Suecia','Túnez'],
+['Lun 15 jun',20260615,'11:00 a.m.',660,'España','Cabo Verde'],
+['Lun 15 jun',20260615,'5:00 p.m.',1020,'Bélgica','Egipto'],
+['Lun 15 jun',20260615,'5:00 p.m.',1020,'Uruguay','Arabia Saudita'],
+['Lun 15 jun',20260615,'11:00 p.m.',1380,'Irán','Nueva Zelanda'],
+['Mar 16 jun',20260616,'5:00 p.m.',1020,'Austria','Jordania'],
+['Mar 16 jun',20260616,'6:00 p.m.',1080,'Francia','Senegal'],
+['Mar 16 jun',20260616,'6:00 p.m.',1080,'Irak','Noruega'],
+['Mar 16 jun',20260616,'9:00 p.m.',1260,'Argentina','Argelia'],
+['Mié 17 jun',20260617,'1:00 p.m.',780,'Portugal','RD Congo'],
+['Mié 17 jun',20260617,'4:00 p.m.',960,'Inglaterra','Croacia'],
+['Mié 17 jun',20260617,'4:00 p.m.',960,'Colombia','Uzbekistán'],
+['Mié 17 jun',20260617,'6:00 p.m.',1080,'Ghana','Panamá'],
+['Jue 18 jun',20260618,'11:00 a.m.',660,'República Checa','Sudáfrica'],
+['Jue 18 jun',20260618,'2:00 p.m.',840,'Canadá','Qatar'],
+['Jue 18 jun',20260618,'5:00 p.m.',1020,'Suiza','Bosnia'],
+['Jue 18 jun',20260618,'9:00 p.m.',1260,'México','Corea del Sur'],
+['Vie 19 jun',20260619,'5:00 p.m.',1020,'Estados Unidos','Australia'],
+['Vie 19 jun',20260619,'5:00 p.m.',1020,'Escocia','Marruecos'],
+['Vie 19 jun',20260619,'6:00 p.m.',1080,'Brasil','Haití'],
+['Vie 19 jun',20260619,'2:00 a.m. (20 jun)',1560,'Turquía','Paraguay'],
+['Sáb 20 jun',20260620,'1:00 p.m.',780,'Países Bajos','Suecia'],
+['Sáb 20 jun',20260620,'6:00 p.m.',1080,'Alemania','Costa de Marfil'],
+['Sáb 20 jun',20260620,'8:00 p.m.',1200,'Ecuador','Curazao'],
+['Sáb 20 jun',20260620,'10:00 p.m.',1320,'Túnez','Japón'],
+['Dom 21 jun',20260621,'11:00 a.m.',660,'España','Arabia Saudita'],
+['Dom 21 jun',20260621,'2:00 p.m.',840,'Nueva Zelanda','Egipto'],
+['Dom 21 jun',20260621,'5:00 p.m.',1020,'Bélgica','Irán'],
+['Dom 21 jun',20260621,'5:00 p.m.',1020,'Uruguay','Cabo Verde'],
+['Lun 22 jun',20260622,'4:00 p.m.',960,'Francia','Irak'],
+['Lun 22 jun',20260622,'5:00 p.m.',1020,'Jordania','Argelia'],
+['Lun 22 jun',20260622,'6:00 p.m.',1080,'Argentina','Austria'],
+['Lun 22 jun',20260622,'7:00 p.m.',1140,'Noruega','Senegal'],
+['Mar 23 jun',20260623,'1:00 p.m.',780,'Portugal','Uzbekistán'],
+['Mar 23 jun',20260623,'5:00 p.m.',1020,'Inglaterra','Ghana'],
+['Mar 23 jun',20260623,'6:00 p.m.',1080,'Panamá','Croacia'],
+['Mar 23 jun',20260623,'10:00 p.m.',1320,'Colombia','RD Congo'],
+['Mié 24 jun',20260624,'4:00 p.m.',960,'República Checa','México'],
+['Mié 24 jun',20260624,'5:00 p.m.',1020,'Suiza','Canadá'],
+['Mié 24 jun',20260624,'5:00 p.m.',1020,'Bosnia','Qatar'],
+['Mié 24 jun',20260624,'5:00 p.m.',1020,'Escocia','Brasil'],
+['Mié 24 jun',20260624,'5:00 p.m.',1020,'Marruecos','Haití'],
+['Mié 24 jun',20260624,'6:00 p.m.',1080,'Sudáfrica','Corea del Sur'],
+['Jue 25 jun',20260625,'3:00 p.m.',900,'Curazao','Costa de Marfil'],
+['Jue 25 jun',20260625,'3:00 p.m.',900,'Ecuador','Alemania'],
+['Jue 25 jun',20260625,'7:00 p.m.',1140,'Japón','Suecia'],
+['Jue 25 jun',20260625,'7:00 p.m.',1140,'Túnez','Países Bajos'],
+['Jue 25 jun',20260625,'8:00 p.m.',1200,'Turquía','Estados Unidos'],
+['Jue 25 jun',20260625,'9:00 p.m.',1260,'Paraguay','Australia'],
+['Vie 26 jun',20260626,'5:00 p.m.',1020,'Noruega','Francia'],
+['Vie 26 jun',20260626,'5:00 p.m.',1020,'Senegal','Irak'],
+['Vie 26 jun',20260626,'7:00 p.m.',1140,'Egipto','Irán'],
+['Vie 26 jun',20260626,'8:00 p.m.',1200,'Cabo Verde','Arabia Saudita'],
+['Vie 26 jun',20260626,'8:00 p.m.',1200,'Nueva Zelanda','Bélgica'],
+['Vie 26 jun',20260626,'10:00 p.m.',1320,'Uruguay','España'],
+['Sáb 27 jun',20260627,'4:00 p.m.',960,'Panamá','Inglaterra'],
+['Sáb 27 jun',20260627,'4:00 p.m.',960,'Croacia','Ghana'],
+['Sáb 27 jun',20260627,'6:30 p.m.',1110,'Colombia','Portugal'],
+['Sáb 27 jun',20260627,'6:30 p.m.',1110,'RD Congo','Uzbekistán'],
+['Sáb 27 jun',20260627,'8:00 p.m.',1200,'Argelia','Austria'],
+['Sáb 27 jun',20260627,'8:00 p.m.',1200,'Jordania','Argentina']
+];
+function groupOf(t){for(const g in GROUPS)if(GROUPS[g].includes(t))return g;return '?';}
+function mdOf(dk){return dk<=20260617?1:dk<=20260623?2:3;}
+function fmtTime(o){ // o en minutos desde medianoche (puede pasar de 1440 = madrugada del día siguiente)
+  let nd=0, mins=o; if(mins>=1440){nd=1;mins-=1440;}
+  let h=Math.floor(mins/60), m=mins%60, ap=h<12?'a.m.':'p.m.', h12=h%12||12;
+  return {txt:`${h12}:${String(m).padStart(2,'0')} ${ap}`, nd};
+}
+
+// --- partidos (desde el fixture real, con corrección de -1 h en hora de Perú) ---
+const M=FIX.map(f=>{
+  const ord=f[3]-60;            // corrección: los horarios estaban 1 h adelantados
+  const t=fmtTime(ord);
+  return {day:f[0],dk:f[1],time:t.txt,nd:t.nd,ord,a:f[4],b:f[5],g:groupOf(f[4]),md:mdOf(f[1])};
+});
+
+// --- Poisson ---
+function pois(k,l){let e=Math.exp(-l),x=1;for(let n=1;n<=k;n++)x*=l/n;return e*x;}
+function over(line,l){ // P(total > line) para línea .5
+  let cum=0;for(let k=0;k<=Math.floor(line);k++)cum+=pois(k,l);return 1-cum;}
+function fair(p){return p>0.0001?(1/p):999;}
+
+// --- modelo de un partido ---
+function model(a,b){
+  const dr=(ELO[a]+(HOSTS[a]?HB:0))-(ELO[b]+(HOSTS[b]?HB:0));
+  const s=dr/180;                          // supremacía en goles
+  const tot=2.5+Math.min(Math.abs(s)*0.22,0.75);
+  let lA=Math.max(0.18,(tot+s)/2), lB=Math.max(0.18,(tot-s)/2);
+  const lT=lA+lB;
+  // córners: base 9.6, + dominancia
+  const corT=9.6+Math.abs(s)*0.7;
+  // tarjetas y faltas: base + leve ajuste por paridad (partidos parejos = más roces)
+  const parity=1-Math.min(Math.abs(s)/3,1);
+  const cardsT=3.7+parity*0.9;
+  const foulsT=22+parity*4;
+  const noGoal=Math.exp(-lT);
+  return {lA,lB,lT,corT,cardsT,foulsT,noGoal,
+    pAfirst:(lA/lT)*(1-noGoal), pBfirst:(lB/lT)*(1-noGoal)};
+}
+
+// --- construir mercados ---
+function markets(a,b){
+  const m=model(a,b), L=[];
+  const add=(cat,name,p,tier)=>L.push({cat,name,p,o:fair(p),tier});
+  // GOLES (alta certeza)
+  add('Goles','Más de 1.5 goles',over(1.5,m.lT),'hi');
+  add('Goles','Más de 2.5 goles',over(2.5,m.lT),'hi');
+  add('Goles','Más de 3.5 goles',over(3.5,m.lT),'hi');
+  add('Goles','Menos de 2.5 goles',1-over(2.5,m.lT),'hi');
+  add('Goles','Ambos equipos marcan',(1-Math.exp(-m.lA))*(1-Math.exp(-m.lB)),'hi');
+  add('Goles',a+' marca 2 o más',over(1.5,m.lA),'hi');
+  add('Goles',b+' marca 2 o más',over(1.5,m.lB),'hi');
+  add('Goles',a+' deja el arco en cero',Math.exp(-m.lB),'hi');
+  add('Goles','Marca primero: '+a,m.pAfirst,'mid');
+  add('Goles','Marca primero: '+b,m.pBfirst,'mid');
+  // CÓRNERS (media)
+  add('Córners','Más de 8.5 córners',over(8.5,m.corT),'mid');
+  add('Córners','Más de 9.5 córners',over(9.5,m.corT),'mid');
+  add('Córners','Más de 10.5 córners',over(10.5,m.corT),'mid');
+  // TARJETAS (baja)
+  add('Tarjetas','Más de 3.5 tarjetas',over(3.5,m.cardsT),'lo');
+  add('Tarjetas','Más de 4.5 tarjetas',over(4.5,m.cardsT),'lo');
+  // FALTAS (baja)
+  add('Faltas','Más de 21.5 faltas',over(21.5,m.foulsT),'lo');
+  add('Faltas','Más de 24.5 faltas',over(24.5,m.foulsT),'lo');
+  return L;
+}
+
+const $=id=>document.getElementById(id);
+const msel=$('match');
+M.forEach((x,i)=>{const o=document.createElement('option');o.value=i;o.textContent=`${x.a} vs ${x.b} · ${x.day} ${x.time}${x.nd?'⁺':''}`;msel.appendChild(o);});
+
+let sortMode='cat';
+document.querySelectorAll('.seg button').forEach(b=>b.addEventListener('click',()=>{
+  document.querySelectorAll('.seg button').forEach(x=>x.classList.remove('on'));
+  b.classList.add('on');sortMode=b.dataset.s;render();}));
+$('match').addEventListener('change',()=>{customMatch=null;render();});
+$('minp').addEventListener('change',render);
+
+let CUR=[], customMatch=null;
+function getMatch(){return customMatch||M[+$('match').value];}
+function render(){
+  const x=getMatch(), L=markets(x.a,x.b), minp=parseFloat($('minp').value);
+  CUR=L;
+  const m=model(x.a,x.b);
+  const sub = x.ko
+    ? `${x.g} · ${x.day} (Perú: hora por confirmar) · goles esperados ${m.lA.toFixed(2)}–${m.lB.toFixed(2)} · total ~${m.lT.toFixed(1)}`
+    : `Grupo ${x.g} · Fecha ${x.md} · ${x.day} · ${x.time}${x.nd?' (madrugada sgte.)':''} (Perú) · goles esperados ${m.lA.toFixed(2)}–${m.lB.toFixed(2)} · total ~${m.lT.toFixed(1)}`;
+  $('head').innerHTML=`<div class="matchhead"><div class="t">${x.a} <span style="color:var(--muted);font-size:15px">vs</span> ${x.b}</div>
+    <div class="s">${sub}</div></div>`;
+  let arr=L.filter(k=>k.p>=minp);
+  let html='';
+  const zone=k=>k.p>=0.45&&k.p<=0.72&&k.o>=1.5;
+  if(sortMode==='cat'){
+    let cur=null;
+    const order={'Goles':0,'Córners':1,'Tarjetas':2,'Faltas':3};
+    arr.sort((p,q)=>order[p.cat]-order[q.cat]||q.p-p.p);
+    arr.forEach(k=>{
+      if(k.cat!==cur){cur=k.cat;
+        const tier=k.tier==='hi'?'<span class="tag hi">certeza alta</span>':k.tier==='mid'?'<span class="tag mid">certeza media</span>':'<span class="tag lo">certeza baja</span>';
+        html+=`<div class="cat">${cur} ${tier}</div>`;}
+      html+=row(k);
+    });
+  }else{
+    arr.sort((p,q)=>sortMode==='odds'?q.o-p.o:q.p-p.p);
+    html+=`<div class="cat">${sortMode==='odds'?'Mayor cuota primero':'Mayor probabilidad primero'}</div>`;
+    arr.forEach(k=>html+=row(k));
+  }
+  $('markets').innerHTML=html||'<div class="banner">Ningún mercado supera ese filtro de probabilidad.</div>';
+  // selector de EV
+  const es=$('evsel');es.innerHTML='';
+  L.forEach((k,i)=>{const o=document.createElement('option');o.value=i;o.textContent=`${k.name} (justa ${k.o.toFixed(2)})`;es.appendChild(o);});
+  function row(k){
+    const z=zone(k);
+    const mlabel=`${x.a} vs ${x.b}`;
+    return `<div class="mkt ${z?'zone':''}">
+      <div class="name">${k.name}${z?' <span class="zoneflag">◆ ZONA VALOR</span>':''}</div>
+      <div class="pwrap"><div class="p">${Math.round(k.p*100)}%</div><div class="plab">prob</div></div>
+      <div class="owrap"><div class="o">${k.o.toFixed(2)}</div><div class="olab">cuota justa</div></div>
+      <button class="bet" data-bet="1" data-m="${esc(mlabel)}" data-name="${esc(k.name)}" data-odd="${k.o.toFixed(2)}" data-p="${k.p.toFixed(4)}">+ Apostar</button>
+    </div>`;
+  }
+}
+
+$('evbtn').addEventListener('click',()=>{
+  const k=CUR[+$('evsel').value], cuota=parseFloat($('evodd').value), out=$('evout');
+  if(!cuota||cuota<=1){out.className='evout neg';out.textContent='Pon una cuota válida (>1.00).';return;}
+  const ev=(k.p*cuota-1)*100;
+  if(ev>=0){out.className='evout pos';out.textContent=`+EV ${ev.toFixed(1)}% — cuota justa ${k.o.toFixed(2)}, te pagan ${cuota.toFixed(2)}. Hay valor en "${k.name}".`;}
+  else{out.className='evout neg';out.textContent=`EV ${ev.toFixed(1)}% — cuota justa ${k.o.toFixed(2)}, te pagan solo ${cuota.toFixed(2)}. Sin valor.`;}
+});
+
+$('foot').innerHTML='<b style="color:#E8EFF2">Sobre la certeza de cada mercado:</b> los de <b style="color:#3FD98A">goles</b> salen del mismo Elo (eloratings.net, 9-jun-2026) convertido a goles esperados con Poisson — es la parte más sólida. Los de <b style="color:#F2B544">córners</b> usan una base internacional (~9.6/partido) ajustada por dominio. Los de <b style="color:#FF6464">tarjetas y faltas</b> son los más flojos: dependen del árbitro, la rivalidad y el estilo, datos que aquí solo estimo con promedios. Úsalos como guía, no como verdad. Ningún goleador puntual (quién marca) está incluido porque eso necesita datos de plantilla que no tengo cargados. Las casas también tienen poco margen extra en estos mercados, así que el valor real aparece poco: confía en el chequeo de EV. Apuesta solo lo que puedas perder. Perú: línea 113 opción 5.';
+
+render();
+
+// ===================== BANCA =====================
+function esc(s){return String(s).replace(/[<>&"]/g,c=>({'<':'&lt;','>':'&gt;','&':'&amp;','"':'&quot;'}[c]));}
+const fmt=(n)=>'S/ '+Number(n).toFixed(2);
+let bank={ini:0,bets:[]};
+let pending=null; // apuesta en el slip
+
+async function bload(){
+  try{const r=await store.get('mundial-banca');if(r&&r.value)bank=JSON.parse(r.value);}catch(e){}
+  if(bank.ini>0)$('bankInput').value=bank.ini;
+  brender();
+}
+async function bsave(){try{await store.set('mundial-banca',JSON.stringify(bank));}catch(e){console.error('No se pudo guardar la banca',e);}}
+
+// fijar banca
+$('bankSet').addEventListener('click',async()=>{
+  const v=parseFloat($('bankInput').value);
+  if(!v||v<=0){return;}
+  bank.ini=v;await bsave();brender();
+});
+
+// abrir slip desde un mercado
+$('markets').addEventListener('click',e=>{
+  const b=e.target.closest('[data-bet]');if(!b)return;
+  if(bank.ini<=0){alert('Primero fija tu banca inicial en la pestaña "Mi banca".');return;}
+  pending={match:b.dataset.m,name:b.dataset.name,oddModel:parseFloat(b.dataset.odd),p:parseFloat(b.dataset.p)};
+  $('slipText').innerHTML=`<b>${esc(pending.match)}</b><br>${esc(pending.name)}`;
+  $('slipOdd').value=pending.oddModel.toFixed(2);
+  $('slipStake').value='';
+  $('slipHint').textContent=`Cuota justa del modelo: ${pending.oddModel.toFixed(2)} · prob ${Math.round(pending.p*100)}%. Cambia el primer campo por la cuota REAL que ves en Apuesta Total / Stake.`;
+  $('slip').classList.add('show');
+  $('slipOdd').focus();$('slipOdd').select();
+});
+$('slipCancel').addEventListener('click',()=>{$('slip').classList.remove('show');pending=null;});
+$('slipAdd').addEventListener('click',async()=>{
+  const stake=parseFloat($('slipStake').value);
+  const odd=parseFloat($('slipOdd').value);
+  if(!pending||!stake||stake<=0){$('slipHint').textContent='Pon un monto válido en soles.';return;}
+  if(!odd||odd<=1){$('slipHint').textContent='Pon una cuota válida (mayor a 1.00).';return;}
+  const ev=(pending.p*odd-1)*100;
+  bank.bets.unshift({id:Date.now(),match:pending.match,name:pending.name,p:pending.p,
+    oddModel:pending.oddModel,odd,stake,ev,result:null,date:new Date().toISOString()});
+  await bsave();
+  $('slip').classList.remove('show');pending=null;
+  brender();
+  document.querySelector('[data-tab="banca"]').click();
+});
+
+// resolver apuestas
+$('pendList').addEventListener('click',async e=>{
+  const btn=e.target.closest('[data-res]');if(!btn)return;
+  const bet=bank.bets.find(x=>x.id===+btn.dataset.id);if(!bet)return;
+  bet.result=btn.dataset.res;
+  bet.resolvedDate=new Date().toISOString();
+  await bsave();brender();
+});
+
+function currentBalance(){
+  let bal=bank.ini;
+  bank.bets.forEach(b=>{
+    if(b.result==='W')bal+=b.stake*(b.odd-1);
+    else if(b.result==='L')bal-=b.stake;
+  });
+  return bal;
+}
+function dayKey(iso){const d=new Date(iso);return d.toLocaleDateString('es-PE',{day:'2-digit',month:'short',year:'numeric'});}
+
+function brender(){
+  const resolved=bank.bets.filter(b=>b.result==='W'||b.result==='L');
+  const wins=resolved.filter(b=>b.result==='W').length;
+  const net=resolved.reduce((a,b)=>a+(b.result==='W'?b.stake*(b.odd-1):-b.stake),0);
+  const pend=bank.bets.filter(b=>!b.result);
+  const pendStake=pend.reduce((a,b)=>a+b.stake,0);
+  const bal=currentBalance();
+  const todayK=dayKey(new Date().toISOString());
+  const todayStake=bank.bets.filter(b=>!b.result&&dayKey(b.date)===todayK).reduce((a,b)=>a+b.stake,0);
+
+  $('bigBal').textContent=fmt(bal);
+  $('bigBal').style.color = net>0?'var(--green)':net<0?'var(--red)':'var(--ink)';
+  $('balIni').textContent=fmt(bank.ini);
+  $('balNet').textContent=(net>=0?'+':'')+fmt(net).replace('S/ ','S/ ');
+  $('balNet').style.color = net>0?'var(--green)':net<0?'var(--red)':'var(--ink)';
+  $('balPend').textContent=fmt(pendStake);
+  $('balN').textContent=resolved.length;
+  $('balHit').textContent=(resolved.length?Math.round(wins/resolved.length*100):0)+'%';
+  $('balToday').textContent=fmt(todayStake);
+  $('bankSub').textContent = bank.ini>0 ? `Banca recreativa de ${fmt(bank.ini)}. Modifícala cuando quieras.` : 'Dinero recreativo. Empieza fijando tu banca inicial.';
+
+  // pendientes
+  if(pend.length){
+    $('pendList').innerHTML=pend.map(b=>`
+      <div class="bet-item">
+        <div class="bt">${esc(b.name)}</div>
+        <div class="bm">${esc(b.match)} · S/ ${b.stake.toFixed(2)} @ ${b.odd.toFixed(2)} · ganancia posible +S/ ${(b.stake*(b.odd-1)).toFixed(2)}${b.ev!=null?` · EV ${b.ev>=0?'+':''}${b.ev.toFixed(0)}%`:''}</div>
+        <div class="bet-acts">
+          <button class="w" data-res="W" data-id="${b.id}">Ganada</button>
+          <button class="l" data-res="L" data-id="${b.id}">Perdida</button>
+          <button class="x" data-res="V" data-id="${b.id}">Anular</button>
+        </div>
+      </div>`).join('');
+  } else $('pendList').innerHTML='<div class="empty">Sin apuestas pendientes. Toca “+ Apostar” en un mercado.</div>';
+
+  // historial por día
+  const done=bank.bets.filter(b=>b.result);
+  if(done.length){
+    const byDay={};
+    done.forEach(b=>{const k=dayKey(b.resolvedDate||b.date);(byDay[k]=byDay[k]||[]).push(b);});
+    let html='';
+    Object.keys(byDay).forEach(k=>{
+      const list=byDay[k];
+      const dpnl=list.reduce((a,b)=>a+(b.result==='W'?b.stake*(b.odd-1):b.result==='L'?-b.stake:0),0);
+      html+=`<div class="daygroup">${k}<span class="daypnl" style="color:${dpnl>0?'var(--green)':dpnl<0?'var(--red)':'var(--muted)'}">${dpnl>=0?'+':''}S/ ${dpnl.toFixed(2)}</span></div>`;
+      list.forEach(b=>{
+        const pnl=b.result==='W'?b.stake*(b.odd-1):b.result==='L'?-b.stake:0;
+        const icon=b.result==='W'?'✅':b.result==='L'?'❌':'⚪';
+        html+=`<div class="bet-item ${b.result}">
+          <div class="bt">${icon} ${esc(b.name)}</div>
+          <div class="bm">${esc(b.match)} · S/ ${b.stake.toFixed(2)} @ ${b.odd.toFixed(2)} · ${b.result==='V'?'anulada':(pnl>=0?'+':'')+'S/ '+pnl.toFixed(2)}</div>
+        </div>`;
+      });
+    });
+    $('histList').innerHTML=html;
+  } else $('histList').innerHTML='<div class="empty">Aún no resuelves ninguna apuesta.</div>';
+}
+
+// ===================== CALENDARIO =====================
+const cg=$('cGroup');Object.keys(GROUPS).forEach(g=>{const o=document.createElement('option');o.value=g;o.textContent='Grupo '+g;cg.appendChild(o);});
+$('cGroup').addEventListener('change',crender);
+$('cMd').addEventListener('change',crender);
+function crender(){
+  const fg=$('cGroup').value, fm=$('cMd').value;
+  let arr=M.map((x,i)=>({x,i})).filter(o=>(fg==='all'||o.x.g===fg)&&(fm==='all'||String(o.x.md)===fm));
+  arr.sort((p,q)=>p.x.dk-q.x.dk||p.x.ord-q.x.ord);
+  let html='',cur=null;
+  arr.forEach(o=>{
+    const x=o.x;
+    if(x.day!==cur){cur=x.day;html+=`<div class="cday">${x.day}</div>`;}
+    html+=`<div class="crow" data-open="${o.i}">
+      <div class="ct">${x.time}${x.nd?' ⁺':''}</div>
+      <div class="cmatch">${esc(x.a)} <span style="color:var(--muted)">vs</span> ${esc(x.b)}</div>
+      <div class="cgr">${x.g}</div>
+      <div class="cgo">›</div>
+    </div>`;
+  });
+  $('calList').innerHTML=html||'<div class="empty">Sin partidos con ese filtro.</div>';
+}
+$('calList').addEventListener('click',e=>{
+  const r=e.target.closest('[data-open]');if(!r)return;
+  customMatch=null;
+  $('match').value=r.dataset.open;render();
+  document.querySelector('[data-tab="mercados"]').click();
+  window.scrollTo({top:0,behavior:'smooth'});
+});
+
+// ===================== ELIMINATORIAS =====================
+const KO_ROUNDS=[
+  {key:'r32',name:'Dieciseisavos de final',win:'28 jun – 3 jul',n:16},
+  {key:'r16',name:'Octavos de final',win:'4 – 7 jul',n:8},
+  {key:'qf',name:'Cuartos de final',win:'9 – 11 jul',n:4},
+  {key:'sf',name:'Semifinales',win:'14 – 15 jul',n:2},
+  {key:'tp',name:'Tercer puesto',win:'18 jul',n:1},
+  {key:'fin',name:'Final',win:'19 jul',n:1}
+];
+const TEAMS=Object.keys(ELO).sort((a,b)=>a.localeCompare(b,'es'));
+let ko={};
+async function koload(){
+  try{const r=await store.get('mundial-ko');if(r&&r.value)ko=JSON.parse(r.value);}catch(e){}
+  KO_ROUNDS.forEach(rd=>{if(!ko[rd.key])ko[rd.key]=Array.from({length:rd.n},()=>({a:'',b:''}));});
+  korender();
+}
+async function kosave(){try{await store.set('mundial-ko',JSON.stringify(ko));}catch(e){console.error('No se pudo guardar eliminatorias',e);}}
+
+function teamOpts(sel){
+  return '<option value="">— elegir —</option>'+TEAMS.map(t=>`<option value="${esc(t)}"${t===sel?' selected':''}>${esc(t)}</option>`).join('');
+}
+function korender(){
+  let html='';
+  KO_ROUNDS.forEach(rd=>{
+    html+=`<div class="koround">${rd.name} <span>· ${rd.win} · ${rd.n} ${rd.n>1?'partidos':'partido'}</span></div>`;
+    ko[rd.key].forEach((s,i)=>{
+      const ready=s.a&&s.b&&s.a!==s.b;
+      const lbl=rd.key==='fin'?'Final':rd.key==='tp'?'Tercer puesto':`${rd.name.split(' ')[0]} ${i+1}`;
+      html+=`<div class="koslot">
+        <div class="kn">${lbl}</div>
+        <div class="kopick">
+          <select data-ko="${rd.key}" data-i="${i}" data-side="a">${teamOpts(s.a)}</select>
+          <span class="vs">vs</span>
+          <select data-ko="${rd.key}" data-i="${i}" data-side="b">${teamOpts(s.b)}</select>
+        </div>
+        <button class="kogo" data-kogo="${rd.key}:${i}" ${ready?'':'disabled'}>${ready?'Ver mercados ›':'Elige ambos equipos'}</button>
+      </div>`;
+    });
+  });
+  $('koList').innerHTML=html;
+}
+$('koList').addEventListener('change',async e=>{
+  const s=e.target.closest('[data-ko]');if(!s)return;
+  ko[s.dataset.ko][+s.dataset.i][s.dataset.side]=s.value;
+  await kosave();korender();
+});
+$('koList').addEventListener('click',e=>{
+  const b=e.target.closest('[data-kogo]');if(!b)return;
+  const [rk,i]=b.dataset.kogo.split(':');
+  const slot=ko[rk][+i], rd=KO_ROUNDS.find(r=>r.key===rk);
+  if(!slot.a||!slot.b||slot.a===slot.b)return;
+  customMatch={a:slot.a,b:slot.b,g:rd.name,day:rd.win,md:'KO',ko:true};
+  render();
+  document.querySelector('[data-tab="mercados"]').click();
+  window.scrollTo({top:0,behavior:'smooth'});
+});
+
+// ===================== PESTAÑAS =====================
+document.querySelectorAll('.tabs button').forEach(t=>t.addEventListener('click',()=>{
+  document.querySelectorAll('.tabs button').forEach(x=>x.classList.remove('on'));
+  t.classList.add('on');
+  const tab=t.dataset.tab;
+  $('tab-mercados').classList.toggle('hidden',tab!=='mercados');
+  $('tab-calendario').classList.toggle('hidden',tab!=='calendario');
+  $('tab-banca').classList.toggle('hidden',tab!=='banca');
+  if(tab==='banca')brender();
+  if(tab==='calendario')crender();
+}));
+
+bload();crender();koload();
+})();
+</script>
+</body>
+</html>
